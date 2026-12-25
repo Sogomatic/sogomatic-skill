@@ -65,18 +65,22 @@ connects everything: placeholders, conditions, PDF fields and webhooks.
    it ends in. Ask only what you can't reasonably decide; propose the rest.
 2. **Look around.** `whoami`, `list_workspaces`, `list_flows` (is there one to
    duplicate?), `list_lists`, and `get_site_settings` for the branding.
-3. **Show a short plan** of the steps, main fields, routes and messages, and
-   get the user's agreement before building anything large.
-4. **Create the lists**, because fields refer to their ids.
-5. **Create the flow**, then archive it with `archive_flow` while you work: a
+3. **Settle the workspace.** If the user hasn't said which workspace the flow
+   belongs to, show them the names from `list_workspaces` and ask. Don't guess
+   from the names or take the first one: the workspace decides which Managers
+   can see and edit the flow. If there is only one, use it and say so.
+4. **Show a short plan** of the workspace, steps, main fields, routes and
+   messages, and get the user's agreement before building anything large.
+5. **Create the lists**, because fields refer to their ids.
+6. **Create the flow**, then archive it with `archive_flow` while you work: a
    new flow is live immediately.
-6. **Create the PDF** if there is one, so that field names can match it.
-7. **Create all the steps**, in order, before any rules: rules refer to step ids.
-8. **Set each step's texts** with `update_step`: buttons, welcome, ending page.
-9. **Create the fields** of each step, in order.
-10. **Add rules, reminders and webhooks.**
-11. **Check everything** with the list below, then `publish_flow`.
-12. **Give the user the link**,
+7. **Create the PDF** if there is one, so that field names can match it.
+8. **Create all the steps**, in order, before any rules: rules refer to step ids.
+9. **Set each step's texts** with `update_step`: buttons, welcome, ending page.
+10. **Create the fields** of each step, in order.
+11. **Add rules, reminders and webhooks.**
+12. **Check everything** with the list below, then `publish_flow`.
+13. **Give the user the link**,
     `https://<account>.sogomatic.com/flows/submit/<flow-name-with-dashes>`, and
     ask them to send a real test through every route. A test sends real
     messages, so use the user's own email and phone.

@@ -10,8 +10,9 @@ Request --email--> Manager approval --approved, email--> Procurement --> end
 
 It uses a list, automatic values, a calculation, conditional fields, summaries,
 HTML emails, reminders and a webhook. `<...>` stands for an id from an earlier
-answer. Before it: `whoami`, `list_workspaces` and `get_site_settings`, then
-agree on the plan and on anything missing in the branding.
+answer. Before it: `whoami`, `list_workspaces` and `get_site_settings`, then ask
+which workspace the flow belongs to, and agree on the plan and on anything
+missing in the branding.
 
 ## 1. List
 
