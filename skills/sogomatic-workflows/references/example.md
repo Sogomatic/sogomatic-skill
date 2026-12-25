@@ -407,7 +407,11 @@ If the user has a system to update, and after they confirm the address:
 1. Read it back with `get_flow` and `get_step`, and go over the checklist in
    `SKILL.md`.
 2. `publish_flow`, since an archived form doesn't open.
-3. Give the user `https://<account>.sogomatic.com/flows/submit/purchase-request`.
+3. Give the user the links:
+   - Form: `https://<account>.sogomatic.com/flows/submit/purchase-request`
+   - Editor: `https://<account>.sogomatic.com/flows/<FLOW_ID>`
+   - Submissions: `https://<account>.sogomatic.com/flows/<FLOW_ID>/reports`
+   - Employees list: `https://<account>.sogomatic.com/lists/<LIST_ID>`
 4. Ask them to put their own email in the list and in the rules, and to test an
    approval, a refusal, and a purchase over 5,000 ₪.
 

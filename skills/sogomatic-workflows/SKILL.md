@@ -80,13 +80,31 @@ connects everything: placeholders, conditions, PDF fields and webhooks.
 10. **Create the fields** of each step, in order.
 11. **Add rules, reminders and webhooks.**
 12. **Check everything** with the list below, then `publish_flow`.
-13. **Give the user the link**,
-    `https://<account>.sogomatic.com/flows/submit/<flow-name-with-dashes>`, and
-    ask them to send a real test through every route. A test sends real
-    messages, so use the user's own email and phone.
+13. **Give the user the links** (see [below](#links-to-give-the-user)) and ask
+    them to send a real test through every route. A test sends real messages, so
+    use the user's own email and phone.
 
 [example.md](references/example.md) goes through these calls for a purchase
 request.
+
+## Links to give the user
+
+Always finish with full, clickable links, each with a few words on what it is
+for. `<account>` is the `accountName` from `whoami`.
+
+| Link | Address | Give it |
+|---|---|---|
+| The form, to share and test | `https://<account>.sogomatic.com/flows/submit/<slug>` | Always |
+| The flow's editor | `https://<account>.sogomatic.com/flows/<flowId>` | Always |
+| Submissions | `https://<account>.sogomatic.com/flows/<flowId>/reports` | Always |
+| A list the flow uses | `https://<account>.sogomatic.com/lists/<listId>` | When you created or used one |
+| PDF preview | From `create_flow_pdf` or `get_flow_pdf` | When there is a PDF. Valid for 15 minutes |
+| Settings | `https://<account>.sogomatic.com/settings` | When branding is missing |
+
+Take the `slug` and ids from `get_flow`; don't build the slug from the name. Say
+that only the form link is public: the others need a login. If the flow is still
+archived, say that the form link won't open until it is published. After
+changing an existing flow, give the form and editor links again.
 
 ## Naming
 
@@ -170,3 +188,4 @@ Read the flow back with `get_flow` and `get_step`, and confirm:
 - [ ] `check_flow_pdf` finds no PDF field that nothing fills
 - [ ] The user confirmed each webhook address
 - [ ] The flow is published
+- [ ] The user got the links to the form, the editor and the submissions
